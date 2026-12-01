@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مجلس القضاء العسكري - الشؤون الادارية</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body class="internal-page">
+  <header class="site-header">
+    <div class="container">
+      <a class="site-title" href="../index.html">الشؤون الادارية</a>
+      <a class="back-link" href="../index.html">← الرئيسية</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>مجلس القضاء العسكري</h1>
+
+    <section class="card">
+      <label for="investigationNumber">رقم ملف التحقيق</label>
+      <input id="investigationNumber" type="text" placeholder="001" />
+
+      <label for="discordId">معرف العسكري (Discord ID)</label>
+      <input id="discordId" type="text" placeholder="773421780605468673" />
+
+      <label for="name">اسم العسكري</label>
+      <input id="name" type="text" placeholder="مـالـك عـمـار " />
+
+      <label for="code">الرمز العسكري</label>
+      <input id="code" type="text" placeholder="P-001" />
+
+      <label for="judgment">الحكم</label>
+      <textarea id="judgment" rows="3" placeholder="اكتب الحكم هنا"></textarea>
+
+      <label for="reason">السبب</label>
+      <textarea id="reason" rows="3" placeholder="اكتب السبب هنا"></textarea>
+    </section>
+
+    <section class="card">
+      <div class="output-header">
+        <label for="output">النتيجة</label>
+        <button id="copyBtn" type="button">نسخ</button>
+      </div>
+      <textarea id="output" rows="30" readonly dir="rtl"></textarea>
+    </section>
+  </main>
+
+  <script src="../js/judiciary/config.js"></script>
+  <script src="../js/judiciary/template.js"></script>
+  <script src="../js/judiciary/app.js"></script>
+</body>
+</html>

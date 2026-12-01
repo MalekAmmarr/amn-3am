@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>توظيف - الشؤون الادارية</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body class="internal-page">
+  <header class="site-header">
+    <div class="container">
+      <a class="site-title" href="../index.html">الشؤون الادارية</a>
+      <a class="back-link" href="hiring.html">← توظيف</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 id="pageTitle">توظيف</h1>
+
+    <p id="unknownType" hidden>
+      نوع غير معروف. ارجع إلى <a class="back-link" href="hiring.html">صفحة التوظيف</a> واختر من البطاقات.
+    </p>
+
+    <div id="formArea">
+      <section class="card">
+        <label for="telegramNo">رقم البرقية</label>
+        <input id="telegramNo" type="text" placeholder="003" dir="ltr" />
+        <label for="userId">ايدي العضو الجديد</label>
+        <input id="userId" type="text" inputmode="numeric" placeholder="مثال: 1017917240512876585" dir="ltr" />
+
+        <div id="rankGroup">
+          <label for="rank">الرتبة</label>
+          <select id="rank"></select>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="output-header">
+          <label for="output">النتيجة</label>
+          <button id="copyBtn" type="button">نسخ</button>
+        </div>
+        <textarea id="output" rows="20" readonly dir="rtl"></textarea>
+      </section>
+    </div>
+  </main>
+
+  <!-- Load order matters: config -> template -> app -->
+  <script src="../js/hiring/config.js"></script>
+  <script src="../js/hiring/template.js"></script>
+  <script src="../js/hiring/app.js"></script>
+</body>
+</html>

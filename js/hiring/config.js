@@ -57,4 +57,10 @@ const HIRING_TYPES = {
     decisionTitle: " قرار توظيف ",
     askRank: true,
   },
+  transferred: {
+    title: "نقل الرتب",
+    telegramNo: "003",
+    decisionTitle: " قرار نقل الرتب",
+    askRank: true,
+  },
 };

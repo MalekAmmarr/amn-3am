@@ -6,7 +6,7 @@ const JUDICIARY_CONFIG = {
 
   copyRole: "<@&1575894695417221140>",
 
-  policeMilitarySignature: "<@773421780605468673>",
+  policeMilitarySignature: "<@1168558471810138202>",
 
   approvalRole: "<@&1575894651259326474>",
 

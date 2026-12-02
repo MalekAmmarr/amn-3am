@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الاستقالات - الشؤون الإدارية</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+
+<body class="internal-page">
+  <header class="site-header">
+    <div class="container">
+      <a class="site-title" href="../index.html">الشؤون الإدارية</a>
+      <a class="back-link" href="../index.html">← الرئيسية</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>الاستقالات</h1>
+
+    <section class="card">
+      <label for="rank">الرتبة</label>
+      <select id="rank">
+        <option value="">اختر الرتبة</option>
+      </select>
+
+      <label for="userId">Discord User ID للعسكري</label>
+      <input
+        id="userId"
+        type="text"
+        inputmode="numeric"
+        placeholder="Discord User ID"
+        dir="ltr"
+      />
+
+      <label for="soldierName">اسم العسكري</label>
+      <input
+        id="soldierName"
+        type="text"
+        placeholder="أدخل اسم العسكري"
+      />
+
+      <label for="soldierCode">الكود</label>
+      <input
+        id="soldierCode"
+        type="text"
+        placeholder="P-001"
+        dir="ltr"
+      />
+
+      <label for="signatureId">Discord User ID لصاحب التوقيع</label>
+      <input
+        id="signatureId"
+        type="text"
+        inputmode="numeric"
+        placeholder="Discord User ID"
+        dir="ltr"
+      />
+    </section>
+
+    <section class="card">
+      <div class="output-header">
+        <label for="output">الرسالة الناتجة</label>
+        <button id="copyBtn" type="button">نسخ</button>
+      </div>
+
+      <textarea
+        id="output"
+        rows="30"
+        readonly
+        dir="rtl"
+      ></textarea>
+    </section>
+  </main>
+
+  <script src="../js/resignation/config.js"></script>
+  <script src="../js/resignation/template.js"></script>
+  <script src="../js/resignation/app.js"></script>
+</body>
+</html>

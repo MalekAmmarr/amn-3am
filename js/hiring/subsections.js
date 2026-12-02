@@ -21,4 +21,10 @@ const HIRING_SECTIONS = [
     icon: "👥",
     href: "hiring-form.html#basic",
   },
+  {
+    title: "نقل الرتب",
+    desc: "قرار نقل الرتب من مقاطعات اخرى",
+    icon: "🔁",
+    href: "hiring-form.html#transferred",
+  },
 ];
